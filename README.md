@@ -3,7 +3,7 @@
 Shows this computer's name, IP addresses and system info on the desktop, drawn onto the wallpaper you already have. Handy for spotting which machine is which in a rack or at FOH, and reading off an IP without opening anything.
 
 ## Install
-- **Mac**: `dist/BEAMid-1.0.1-mac-arm64.dmg` (Apple Silicon). The app isn't signed, so the first time: right-click BEAMid → **Open** → **Open**.
+- **Mac**: `BEAMid-<version>-mac-arm64.dmg` (Apple Silicon). It's signed and notarized by Apple (from 1.0.11), so it opens with a normal double-click.
 - **Windows**: `dist/BEAMid-Setup-1.0.1.exe` installs it; `dist/BEAMid-Portable-1.0.1.exe` runs without installing. SmartScreen will warn on first launch: **More info → Run anyway**.
 
 The installed version starts with the computer (untick **Start BEAMid when this computer starts** to stop that).
